@@ -20,10 +20,17 @@
             bindings = <&bootloader>;
         };
 
-        /* Combo nas duas pontas da metade esquerda: 1 (pos 0) + 5 (pos 4) - para quando só a esquerda estiver plugada */
+        /* Combo nas duas pontas da metade esquerda: 1 (pos 0) + 5 (pos 4) */
         combo_bootloader_left_num_ends {
             timeout-ms = <60>;
             key-positions = <0 4>;
+            bindings = <&bootloader>;
+        };
+
+        /* Combo nas duas pontas da metade direita: 6 (pos 5) + 0 (pos 9) */
+        combo_bootloader_right_num_ends {
+            timeout-ms = <60>;
+            key-positions = <5 9>;
             bindings = <&bootloader>;
         };
     };
