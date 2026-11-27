@@ -42,8 +42,8 @@ RC(2, 0) RC(2, 1) RC(2, 2) RC(2, 3) RC(2, 4) RC(2, 5) RC(2, 6) RC(2, 7) RC(2, 8)
 RC(3, 0) RC(3, 1) RC(3, 2) RC(3, 3) RC(3, 4) RC(3, 5) RC(3, 6) RC(3, 7) RC(3, 8) RC(3, 9)
 /* Row 4: Row of 5 keys per half (5 keys left, 5 keys right) */
 RC(4, 0) RC(4, 1) RC(4, 2) RC(4, 3) RC(4, 4) RC(4, 5) RC(4, 6) RC(4, 7) RC(4, 8) RC(4, 9)
-/* Row 5: 2 thumb keys per half on columns of numbers 4 and 5 (2 keys left, 2 keys right) */
-                  RC(5, 3) RC(5, 4) RC(5, 5) RC(5, 6)
+/* Row 5: Left thumb on col 3 & 4 (numbers 4 & 5), Right thumb on col 8 & 9 (numbers 9 & 0) */
+                  RC(5, 3) RC(5, 4)                                     RC(5, 8) RC(5, 9)
         >;
     };
 };
