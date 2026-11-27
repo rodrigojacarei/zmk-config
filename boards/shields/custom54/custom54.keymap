@@ -42,10 +42,10 @@
 &kp A      &kp S     &kp D     &kp F     &kp G           &kp H      &kp J     &kp K     &kp L     &kp SEMI
 /* Row 3: Bottom */
 &kp Z      &kp X     &kp C     &kp V     &kp B           &kp N      &kp M     &kp COMMA &kp DOT   &kp MINUS
-/* Row 4: Extra bottom keys */
-           &kp LALT  &kp LGUI                                       &kp RGUI  &kp RALT
-/* Row 5: Thumb clusters */
-&kp TAB    &kp ESC   &kp LCTRL &kp LSHFT &lt LOWER SPACE &lt RAISE RET &kp BSPC  &kp DEL   &kp RSHFT &kp RCTRL
+/* Row 4: 5 keys per half */
+&kp TAB    &kp LALT  &kp LGUI  &kp ESC   &kp LCTRL       &kp RCTRL  &kp DEL   &kp RGUI  &kp RALT  &kp BSPC
+/* Row 5: 2 thumb keys per half (columns of 4 and 5) */
+                     &kp LSHFT &lt LOWER SPACE          &lt RAISE RET &kp RSHFT
             >;
         };
 
@@ -61,9 +61,9 @@
 /* Row 3 */
 &bt BT_CLR &bt BT_SEL 0    &bt BT_SEL 1    &out OUT_BLE    &out OUT_TOG      &kp INS    &kp PSCRN &trans    &trans    &trans
 /* Row 4 */
-           &bootloader     &mo RAISE                                                    &trans     &bootloader
+&bootloader &trans         &trans          &trans          &mo RAISE         &trans     &trans    &trans    &trans    &bootloader
 /* Row 5 */
-&trans     &trans          &trans          &mo RAISE       &trans            &trans     &trans    &trans    &trans    &trans
+                           &mo RAISE       &trans                            &trans     &mo RAISE
             >;
         };
 
@@ -79,9 +79,9 @@
 /* Row 3 */
 &kp TILDE  &rgb_ug RGB_HUI &rgb_ug RGB_HUD &rgb_ug RGB_SAI &rgb_ug RGB_SAD   &out OUT_BLE &out OUT_USB &out OUT_TOG &studio_unlock &bt BT_CLR_ALL
 /* Row 4 */
-           &bootloader     &sys_reset                                                   &sys_reset &bootloader
+&bootloader &sys_reset     &trans          &trans          &trans            &trans     &trans    &trans    &sys_reset &bootloader
 /* Row 5 */
-&trans     &trans          &trans          &trans          &trans            &trans     &trans    &trans    &trans    &trans
+                           &trans          &trans                            &trans     &trans
             >;
         };
     };
