@@ -43,9 +43,9 @@
 /* Row 3: Bottom */
 &kp Z      &kp X     &kp C     &kp V     &kp B           &kp N      &kp M     &kp COMMA &kp DOT   &kp MINUS
 /* Row 4: 5 keys per half */
-&kp TAB    &kp LALT  &kp LGUI  &kp ESC   &kp LCTRL       &kp RCTRL  &kp DEL   &kp RGUI  &kp RALT  &kp BSPC
+&kp TAB    &kp LALT  &kp LGUI  &kp ESC   &kp LCTRL       &kp RCTRL  &kp DEL   &kp RGUI  &kp RALT  &kp RSHFT
 /* Row 5: 2 thumb keys per half (columns of 4 and 5) */
-                     &kp LSHFT &lt LOWER SPACE          &lt RAISE RET &kp RSHFT
+                     &kp LSHFT &lt LOWER SPACE          &lt RAISE RET &kp BSPC
             >;
         };
 
