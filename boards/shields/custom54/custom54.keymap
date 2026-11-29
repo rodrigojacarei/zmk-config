@@ -48,7 +48,7 @@
 /* Row 2: Home */
 &kp A      &kp S     &kp D     &kp F     &kp G           &kp H      &kp J     &kp K     &kp L     &kp SEMI
 /* Row 3: Bottom */
-&kp Z      &kp X     &kp C     &kp V     &kp B           &kp N      &kp M     &kp COMMA &kp DOT   &kp MINUS
+&kp Z      &kp X     &kp C     &kp V     &kp B           &kp N      &kp M     &kp COMMA &kp DOT   &kp FSLH
 /* Row 4: 5 keys per half */
 &kp TAB    &kp LALT  &kp LGUI  &kp ESC   &kp LCTRL       &kp RCTRL  &kp DEL   &kp RGUI  &kp RALT  &kp RSHFT
 /* Row 5: 2 thumb keys per half (columns of 4 and 5) */
