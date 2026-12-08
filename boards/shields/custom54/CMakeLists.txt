@@ -1,15 +1,19 @@
 if(CONFIG_ZMK_DISPLAY)
-    zephyr_library()
-    zephyr_library_include_directories(${ZEPHYR_LVGL_MODULE_DIR})
-    zephyr_library_include_directories(${ZEPHYR_BASE}/lib/gui/lvgl/)
-    zephyr_library_include_directories(${ZEPHYR_BASE}/drivers)
-    zephyr_library_include_directories(${CMAKE_SOURCE_DIR}/include)
-    zephyr_library_sources(widgets/goku_images.c)
-    zephyr_library_sources(widgets/goku_widget.c)
+    target_include_directories(app PRIVATE
+        ${ZEPHYR_LVGL_MODULE_DIR}
+        ${ZEPHYR_BASE}/lib/gui/lvgl/
+        ${ZEPHYR_BASE}/drivers
+        ${CMAKE_SOURCE_DIR}/include
+        ${CMAKE_CURRENT_SOURCE_DIR}
+    )
+    target_sources(app PRIVATE
+        widgets/goku_images.c
+        widgets/goku_widget.c
+    )
 
     if(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
-        zephyr_library_sources(central_goku_overlay.c)
+        target_sources(app PRIVATE central_goku_overlay.c)
     else()
-        zephyr_library_sources(peripheral_status_screen.c)
+        target_sources(app PRIVATE peripheral_status_screen.c)
     endif()
 endif()
