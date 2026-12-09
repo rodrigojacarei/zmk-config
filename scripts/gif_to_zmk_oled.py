@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Convert a GIF/WebP animation into LVGL 1-bit indexed C arrays for zmk-nice-oled.
 
+Inspired by: https://github.com/younes-makhchan/oled-animation (adapted for ZMK LVGL).
+
 Usage:
   python3 scripts/gif_to_zmk_oled.py input.gif output_goku.c --width 128 --height 48 --zoom 1.35 --max-frames 24
 
