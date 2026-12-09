@@ -22,10 +22,16 @@ REPORT_SIZE = 32
 
 def get_volume() -> int:
     try:
+        env = os.environ.copy()
+        sudo_uid = env.get("SUDO_UID")
+        if sudo_uid and "XDG_RUNTIME_DIR" not in env:
+            env["XDG_RUNTIME_DIR"] = f"/run/user/{sudo_uid}"
+            env.setdefault("DBUS_SESSION_BUS_ADDRESS", f"unix:path=/run/user/{sudo_uid}/bus")
         out = subprocess.check_output(
             ["wpctl", "get-volume", "@DEFAULT_AUDIO_SINK@"],
             stderr=subprocess.DEVNULL,
             text=True,
+            env=env,
         )
         m = re.search(r"([0-9.]+)", out)
         if m:
